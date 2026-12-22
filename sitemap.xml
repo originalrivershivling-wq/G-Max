@@ -1,0 +1,9 @@
+g-max/
+├── index.html                  # Claude-style UI ("G-Max By Gouraw") — users choose models only
+├── api/
+│   └── chat.js                 # Serverless API proxy (reads OPENROUTER_API_KEY securely)
+├── config/
+│   ├── models.json             # Model list shown to users (starts with nvidia/nemotron-3.5-super-vl:free)
+│   └── local-secret.example.js # Optional local-only template (real key stays gitignored)
+├── vercel.json                 # Vercel config
+└── .gitignore                  # Prevents .env or local-secret.js from ever leaking to GitHub
