@@ -1,0 +1,22 @@
+[
+  {
+    "id": "nvidia/nemotron-3.5-super-vl:free",
+    "label": "Nemotron 3.5 Super VL (Free)"
+  },
+  {
+    "id": "deepseek/deepseek-r1:free",
+    "label": "DeepSeek R1 (Free)"
+  },
+  {
+    "id": "google/gemini-2.0-flash-exp:free",
+    "label": "Gemini 2.0 Flash (Free)"
+  },
+  {
+    "id": "meta-llama/llama-3.3-70b-instruct:free",
+    "label": "Llama 3.3 70B (Free)"
+  },
+  {
+    "id": "qwen/qwen-2.5-coder-32b-instruct:free",
+    "label": "Qwen 2.5 Coder 32B (Free)"
+  }
+]
