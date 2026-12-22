@@ -1,4 +1,0 @@
-.env
-.env.local
-config/local-secret.js
-node_modules/
